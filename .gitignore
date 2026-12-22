@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.deps/
+.ipynb_checkpoints/
+.vscode/
+data/raw/
+models/
+*.joblib
+.DS_Store
+Thumbs.db

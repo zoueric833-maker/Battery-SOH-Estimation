@@ -1,0 +1,51 @@
+{
+  "features": {
+    "cc_s": "恒流段时长 (s)",
+    "cv_to_100ma_s": "恒压段至 0.1 A 时长 (s)",
+    "window_s": "3.90–4.10 V 用时 (s)",
+    "slope_mv_s": "恒流段平均升压速率 (mV/s)",
+    "cc_delta_c": "恒流段温差 (°C)",
+    "peak_temp_c": "充电最高温度 (°C)",
+    "decay_per_h": "恒压电流对数衰减率 (1/h)"
+  },
+  "target": "soh_pct",
+  "id_only": [
+    "cell",
+    "cycle"
+  ],
+  "rated_ah": 2.0,
+  "folds": [
+    {
+      "train_cells": [
+        "B0006",
+        "B0007",
+        "B0018"
+      ],
+      "test_cell": "B0005"
+    },
+    {
+      "train_cells": [
+        "B0005",
+        "B0007",
+        "B0018"
+      ],
+      "test_cell": "B0006"
+    },
+    {
+      "train_cells": [
+        "B0005",
+        "B0006",
+        "B0018"
+      ],
+      "test_cell": "B0007"
+    },
+    {
+      "train_cells": [
+        "B0005",
+        "B0006",
+        "B0007"
+      ],
+      "test_cell": "B0018"
+    }
+  ]
+}
